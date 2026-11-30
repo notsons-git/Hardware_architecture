@@ -233,7 +233,7 @@ $$
 |:---:|---|
 | 1 | $0$ |
 | 2 | $A \to (\overline B \land \overline C)$ |
-| 3 | $1$ — тождественно истинное выражение |
+| 3 | $1$ |
 | 4 | $\overline A \land \overline B$ |
 | 5 | $\overline Y$ |
 
