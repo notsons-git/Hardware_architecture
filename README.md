@@ -23,6 +23,7 @@
 |---|---|
 | 01 | [Системы счисления и перевод чисел](./1-semester/lesson-works/lesson-01-number-systems.md) |
 | 02 | [Шифраторы, дешифраторы и компараторы](./1-semester/lesson-works/lesson-02-encoder-decoder-comparator.md) |
+| 03 | [Самостоятельная работа № 1 — системы счисления](./1-semester/lesson-works/independent-work-1.md) |
 
 ## Домашние задания
 
