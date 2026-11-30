@@ -19,7 +19,6 @@ from __future__ import annotations
 
 import itertools
 import re
-import sys
 from pathlib import Path
 
 
@@ -303,7 +302,7 @@ def create_excel(variables, expressions, output_path: Path):
             ("#FFF2CC", "#9C8A32"),  # импликация
             ("#DDEBF7", "#2186B5"),  # промежуточное выражение
             ("#F4CCCC", "#B22222"),  # промежуточное выражение
-            ("#E4DFEC", "#8064A2),  # итог
+            ("#E4DFEC", "#8064A2"),  # итог
         ]
 
         for column in range(1, total_columns + 1):
