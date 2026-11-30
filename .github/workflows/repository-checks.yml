@@ -1,0 +1,61 @@
+name: Repository checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate materials
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check Python syntax
+        run: python -m py_compile tools/truth-table-generator/truth_table_generator.py
+
+      - name: Check local Markdown links
+        run: |
+          python - <<'PY'
+          import pathlib
+          import re
+          import sys
+          from urllib.parse import unquote
+
+          root = pathlib.Path.cwd()
+          markdown_files = list(root.rglob("*.md"))
+          link_pattern = re.compile(r"!?(?:\[[^\]]*\])\(([^)]+)\)")
+          broken = []
+
+          for file in markdown_files:
+              content = file.read_text(encoding="utf-8")
+              for raw_link in link_pattern.findall(content):
+                  target = raw_link.strip().split()[0].strip("<>")
+                  if not target or target.startswith(("http://", "https://", "mailto:", "#")):
+                      continue
+                  target = unquote(target.split("#", 1)[0])
+                  if not target:
+                      continue
+                  resolved = (file.parent / target).resolve()
+                  if not resolved.exists():
+                      broken.append(f"{file.relative_to(root)} -> {target}")
+
+          if broken:
+              print("Broken local Markdown links:")
+              print("\n".join(broken))
+              sys.exit(1)
+
+          print(f"Checked local links in {len(markdown_files)} Markdown files.")
+          PY
