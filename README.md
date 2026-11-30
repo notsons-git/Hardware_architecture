@@ -11,12 +11,18 @@
 
 ---
 
-## Материалы
+## Классные работы
 
-| Раздел | Содержание |
+| № | Работа |
 |---|---|
-| **Занятия** | [01 — Системы счисления](./1-semester/lesson-works/lesson-01-number-systems.md) · [02 — Шифраторы, дешифраторы и компараторы](./1-semester/lesson-works/lesson-02-encoder-decoder-comparator.md) |
-| **Домашние задания** | [Homework 1](./1-semester/homework/homework-1.md) |
+| 01 | [Системы счисления и перевод чисел](./1-semester/lesson-works/lesson-01-number-systems.md) |
+| 02 | [Шифраторы, дешифраторы и компараторы](./1-semester/lesson-works/lesson-02-encoder-decoder-comparator.md) |
+
+## Домашние задания
+
+| № | Работа |
+|---|---|
+| 01 | [Homework 1](./1-semester/homework/homework-1.md) |
 
 ---
 
