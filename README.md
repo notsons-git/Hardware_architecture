@@ -15,6 +15,7 @@
 ### Справочные материалы
 - [Законы алгебры логики](1-semester/reference/boolean-algebra.md)
 - [Построение логических схем в Falstad](1-semester/reference/falstad.md)
+- [Шифраторы, дешифраторы и цифровые компараторы](1-semester/reference/encoder-decoder-comparator.md)
 
 ## Примечание
 
