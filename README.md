@@ -26,6 +26,10 @@
 
 ---
 
+## Инструменты
+
+- [Генератор таблиц истинности для Excel](./tools/truth-table-generator/README.md)
+
 ## Важные ссылки
 
 - [Репозиторий преподавателя](https://gitflic.ru/project/mathros/mfua)
