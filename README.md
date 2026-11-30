@@ -15,7 +15,7 @@
 - [Занятие 1. Системы счисления и перевод чисел](1-semester/lesson-works/lesson-01-number-systems.md)
 
 ### Домашние задания
-- [Домашнее задание № 1 — вариант 25](1-semester/homework/homework-01-variant-25.md)
+- [Homework 1](1-semester/homework/homework%201.md)
 
 ## Примечание
 
