@@ -70,30 +70,48 @@ $$
 (\overline{(Z \land \overline X)} \lor Y)
 $$
 
-**1.** Импликация равна $1$, если её левая часть равна $0$. Поэтому достаточно проверить случай, когда левая часть равна $1$.
+**Шаг 1.** Заменим импликацию по закону:
 
 $$
-\overline Y = 1,\quad \overline X = 1,\quad \overline Z = 1
+A \to B = \overline A \lor B
 $$
-
-Отсюда:
-
-$$
-Y = 0,\quad X = 0,\quad Z = 0
-$$
-
-**2.** Подставим значения в правую часть:
 
 $$
 \begin{aligned}
-&\overline{(Z \land \overline X)} \lor Y \\
-&= \overline{(0 \land 1)} \lor 0 \\
-&= \overline 0 \lor 0 \\
-&= 1
+&\overline{(\overline Y \land \overline X \land \overline Z)}
+\lor \overline{(Z \land \overline X)} \lor Y
 \end{aligned}
 $$
 
-При истинной левой части правая часть тоже истинна. Если левая часть ложна, импликация также равна $1$.
+**Шаг 2.** Применим закон де Моргана: отрицание конъюнкции заменяем дизъюнкцией отрицаний.
+
+$$
+(Y \lor X \lor Z) \lor (\overline Z \lor X) \lor Y
+$$
+
+**Шаг 3.** Переставим и сгруппируем слагаемые по переменным (переместительный и сочетательный законы):
+
+$$
+X \lor X \lor Y \lor Y \lor Z \lor \overline Z
+$$
+
+По закону идемпотентности $X \lor X = X$ и $Y \lor Y = Y$:
+
+$$
+X \lor Y \lor Z \lor \overline Z
+$$
+
+**Шаг 4.** По закону исключённого третьего:
+
+$$
+Z \lor \overline Z = 1
+$$
+
+Следовательно:
+
+$$
+X \lor Y \lor 1 = 1
+$$
 
 **Ответ:**
 
