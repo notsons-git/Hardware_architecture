@@ -13,6 +13,7 @@
 
 ### Занятия
 - [Занятие 1. Системы счисления и перевод чисел](1-semester/lesson-works/lesson-01-number-systems.md)
+- [Занятие 2. Шифраторы, дешифраторы и компараторы](1-semester/lesson-works/lesson-02-encoder-decoder-comparator.md)
 
 ### Домашние задания
 - [Homework 1](1-semester/homework/homework-1.md)
