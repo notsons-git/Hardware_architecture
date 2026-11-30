@@ -1,4 +1,4 @@
-[← Главная](../../README.md)
+[![← Главная](https://img.shields.io/badge/←-ГЛАВНАЯ-20252B?style=flat-square)](../../README.md)
 
 # Самостоятельная работа № 1
 
