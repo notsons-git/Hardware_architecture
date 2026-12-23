@@ -85,12 +85,12 @@ $$
 
 1. Раскроем скобки:
 
-   $$
-   f=(z\lor x)\cdot\overline y\cdot x\cdot z
+   $
+   f=(z\lor x)\cdot\overline{y}\cdot x\cdot z
    \lor u\cdot x\cdot z
-   \lor\overline x\cdot x\cdot z
+   \lor \overline{x}\cdot x\cdot z
    \lor v\cdot x\cdot z
-   $$
+   $
 
 2. Так как $\overline x\cdot x=0$, слагаемое с $\overline x$ исчезает.
 3. $(z\lor x)\cdot x\cdot z\cdot\overline y=(zx\lor x)\cdot z\cdot\overline y=x\cdot z\cdot\overline y$ (по закону поглощения).
