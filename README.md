@@ -29,7 +29,8 @@
 
 | № | Работа |
 |---|---|
-| 01 | [Homework 1 — вариант 11](./1-semester/homework/homework-1.md) |
+| 01 | [Домашняя работа № 1 — вариант 11](./1-semester/homework/homework-1.md) |
+| 02 | [Домашняя работа № 2 — вариант 4](./1-semester/homework/homework-2.md) |
 
 ## Инструменты
 
