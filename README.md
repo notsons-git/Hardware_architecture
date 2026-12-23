@@ -11,6 +11,7 @@
 
 [![Классные работы](https://img.shields.io/badge/КЛАССНЫЕ_РАБОТЫ-20252B?style=flat-square)](#классные-работы)
 [![Домашние задания](https://img.shields.io/badge/ДОМАШНИЕ_ЗАДАНИЯ-20252B?style=flat-square)](#домашние-задания)
+[![Презентации](https://img.shields.io/badge/ПРЕЗЕНТАЦИИ-20252B?style=flat-square)](#презентации)
 [![Инструменты](https://img.shields.io/badge/ИНСТРУМЕНТЫ-20252B?style=flat-square)](#инструменты)
 
 </div>
@@ -30,6 +31,10 @@
 | № | Работа |
 |---|---|
 | 01 | [Домашняя работа № 1 — вариант 11](./1-semester/homework/homework-1.md) |
+
+## Презентации
+
+- [Все презентации](./1-semester/presentations/README.md)
 
 ## Инструменты
 
